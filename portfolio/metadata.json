@@ -1,0 +1,6 @@
+{
+  "name": "Yeswanth Kanduri - Portfolio",
+  "description": "Futuristic cyberpunk-inspired portfolio with interactive AI assistant for Yeswanth Kanduri, a Computer Science Engineering student explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
